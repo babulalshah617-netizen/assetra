@@ -1,13 +1,13 @@
 {
-  "projectId": "73506972",
+  "projectId": "74055698",
   "functions": {
     "auth-login": {
       "hasChanged": false,
-      "hash": "00e7a5353cf9b1f97aa4d9e4b5e24fedc57713d29a603a71066e60fd000220f5"
+      "hash": "38208962fee64e10a3e4c31ff93615860a88d7554f07d509df1611c406067f22"
     },
     "register-with-key": {
       "hasChanged": false,
-      "hash": "d1648a650725db74ff0e1d4226c7c202579e7d4c5c38ded2ae3349d2531581e4"
+      "hash": "32a92a0543acff8f47380fe5acf2e77c666b4ab591b6d221b89f0d210fc2fb35"
     }
   }
 }
