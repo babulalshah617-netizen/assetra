@@ -37,9 +37,9 @@ export default function AuthPage() {
       <label>User ID<input required autoFocus value={userCode} onChange={(e) => setUserCode(e.target.value)} autoComplete="username" /></label>
       <label>Password<span className="rg-code"><input required type={showPassword ? 'text' : 'password'} value={password} onChange={(e) => setPassword(e.target.value)} autoComplete="current-password" /><button type="button" onClick={() => setShowPassword(!showPassword)} aria-label={showPassword ? 'Hide password' : 'Show password'}>{showPassword ? <EyeOff size={18} /> : <Eye size={18} />}</button></span></label>
       <button className="rg-main" disabled={loading}>{loading ? 'Signing in…' : 'Sign in'}</button>
+      {error && <p role="alert">{error}</p>}
+      <p className="rg-foot">Need an account? <Link to="/register">Register here</Link></p>
     </form>
-    {error && <p role="alert">{error}</p>}
-    <p>New here? <Link to="/register">Register with an access code</Link></p>
     </main>
   </div>;
 }
