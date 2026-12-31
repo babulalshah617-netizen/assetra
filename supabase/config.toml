@@ -1,0 +1,6 @@
+[functions.auth-login]
+verify_jwt = false
+
+[functions.register-with-key]
+verify_jwt = false
+

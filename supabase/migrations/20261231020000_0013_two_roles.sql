@@ -1,0 +1,10 @@
+begin;
+drop trigger if exists profiles_guard_approval on public.profiles;
+drop function if exists public.guard_approval();
+drop function if exists public.review_admin_registration(uuid,boolean);
+update public.profiles set status='Active', account_type='admin' where approval_status='pending';
+update public.profiles set approval_status='approved' where approval_status='pending';
+alter table public.profiles drop constraint if exists profiles_role_check;
+update public.profiles set role = case when account_type='admin' then 'Hospital Administrator' else 'Department User' end;
+alter table public.profiles add constraint profiles_role_check check (role in ('Hospital Administrator','Department User'));
+commit;
